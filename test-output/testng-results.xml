@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-02T13:02:02 IST" name="Default suite" finished-at="2026-02-02T13:02:42 IST" duration-ms="39399">
+    <groups>
+    </groups>
+    <test started-at="2026-02-02T13:02:02 IST" name="Default test" finished-at="2026-02-02T13:02:42 IST" duration-ms="39399">
+      <class name="com.Webdriver.Casestudy.Three.BrowserTestCaseStudy">
+        <test-method signature="EdgeBroser()[pri:0, instance:com.Webdriver.Casestudy.Three.BrowserTestCaseStudy@36fc695d]" started-at="2026-02-02T13:02:02 IST" name="EdgeBroser" finished-at="2026-02-02T13:02:13 IST" duration-ms="10281" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EdgeBroser -->
+        <test-method signature="FirefoxBrowser()[pri:1, instance:com.Webdriver.Casestudy.Three.BrowserTestCaseStudy@36fc695d]" started-at="2026-02-02T13:02:13 IST" name="FirefoxBrowser" finished-at="2026-02-02T13:02:25 IST" duration-ms="12109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FirefoxBrowser -->
+        <test-method signature="ChromeBroser()[pri:2, instance:com.Webdriver.Casestudy.Three.BrowserTestCaseStudy@36fc695d]" started-at="2026-02-02T13:02:25 IST" name="ChromeBroser" finished-at="2026-02-02T13:02:30 IST" duration-ms="5717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ChromeBroser -->
+        <test-method signature="ChromeBroser1()[pri:3, instance:com.Webdriver.Casestudy.Three.BrowserTestCaseStudy@36fc695d]" started-at="2026-02-02T13:02:30 IST" name="ChromeBroser1" finished-at="2026-02-02T13:02:35 IST" duration-ms="4593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ChromeBroser1 -->
+        <test-method signature="EdgeBrower1()[pri:4, instance:com.Webdriver.Casestudy.Three.BrowserTestCaseStudy@36fc695d]" started-at="2026-02-02T13:02:35 IST" name="EdgeBrower1" finished-at="2026-02-02T13:02:42 IST" duration-ms="6642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EdgeBrower1 -->
+      </class> <!-- com.Webdriver.Casestudy.Three.BrowserTestCaseStudy -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
